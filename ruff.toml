@@ -1,0 +1,21 @@
+line-length = 100
+
+[lint]
+select = ["ALL"]
+ignore = [
+    "CPY001",
+    "COM812",
+    "D203",
+    "D213",
+    "D100",
+    "D104",
+    "D107",
+    "T201",
+    "PLR2004",
+    "EM101",
+    "TRY003",
+]
+
+[lint.per-file-ignores]
+"tests/*.py" = ["S101", "ANN", "D", "N806"]
+
