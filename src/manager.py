@@ -202,7 +202,7 @@ class Manager:
         total_due = sum(
             bill.amount_pln for bill in self.bills if bill.settlement_year == year
         )
-        return total_income - total_due
+        return total_income + total_due
 
     def has_any_bills(self, apartment_key: str, year: int, month: int) -> bool:
         """Check if there are any bills for a given apartment key, year, and month."""
